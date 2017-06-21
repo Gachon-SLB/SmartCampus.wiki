@@ -10,6 +10,8 @@
 
 ## [3. Implementation](https://github.com/Gachon-SLB/SmartCampus/wiki/3.-Implementation "Implementation")
 
+## [Get Started!](https://github.com/Gachon-SLB/SmartCampus/wiki/Get-Started! "Get Started")
+
 <div align=center>
 <img src="https://github.com/Gachon-SLB/SmartCampus_wiki/blob/c16304a5f17fedbc26df011f5ee27dd76ecfb8e9/thankyou.png" height = 350 weight = 450 >
 </div>
